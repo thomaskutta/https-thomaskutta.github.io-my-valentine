@@ -1,0 +1,25 @@
+body {
+    background-color: pink;
+    text-align: center;
+    margin-top: 150px;
+    font-family: Arial;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    margin: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#yes {
+    background-color: red;
+    color: white;
+}
+
+#no {
+    background-color: gray;
+    color: white;
+}

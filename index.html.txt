@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 id="text">Will you be my Valentine, Anu? ❤️</h1>
+
+    <button id="yes">Yes 😍</button>
+    <button id="no">No 😢</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
